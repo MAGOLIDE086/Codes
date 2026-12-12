@@ -15,3 +15,27 @@ count = 0
 while count < 5:
     print(count)
     count += 1
+    
+while True:
+    print(count)
+    count += 1
+    if count >= 5:
+        break
+    
+for x in range(10):
+    if x % 2 == 0:
+        continue
+    print(x)
+    
+while(count<5):
+    print(count)
+    count += 1
+else:
+    print("count value reached %d" %(count))
+    
+for i in range(1, 10):
+    if(i%5==0):
+        break
+    print(i)
+else:
+    print("this is not printed because for loop is termunated because of break but not due to fail in condition")
