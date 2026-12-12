@@ -1,0 +1,1 @@
+astring = "Hello World!"
