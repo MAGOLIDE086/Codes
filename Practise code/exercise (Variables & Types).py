@@ -30,8 +30,3 @@ one = 1
 two = 2
 hello1 = "hello"
 print(one, two, hello1)
-
-
-
-
-
